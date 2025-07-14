@@ -24,7 +24,7 @@ public class AppApi
         @Override
         public void handle(HttpExchange exchange) throws IOException {
             if ("GET".equals(exchange.getRequestMethod())) {
-                String response = "{\"message\":\"Olá, mundo!\"}";
+                String response = "{\"message\":\"Olá, mundo2!\"}";
 
                 exchange.getResponseHeaders().add("Content-Type", "application/json");
                 exchange.sendResponseHeaders(200, response.getBytes().length);
